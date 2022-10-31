@@ -258,6 +258,7 @@ PRODUCT_PACKAGES += \
     sensors.dynamic_sensor_hal:64
 
 # Shipping API level
+BOARD_SHIPPING_API_LEVEL := 31
 PRODUCT_SHIPPING_API_LEVEL := 31
 
 # Soong namespaces
