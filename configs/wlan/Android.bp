@@ -6,7 +6,7 @@
 cc_defaults {
     name: "libwifi-hal-mediatek",
     whole_static_libs: [
-        "//hardware/mediatek/wlan/wifi_hal:libwifi-hal-mediatek",
+        "//device/advan/X1/configs/wlan/wifi_hal:libwifi-hal-mediatek",
     ],
     shared_libs: [
         "libcrypto",

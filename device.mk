@@ -158,6 +158,11 @@ PRODUCT_PACKAGES += \
     wlan_assistant \
     chipinfo
 
+# Device Soong namespaces
+PRODUCT_SOONG_NAMESPACES += \
+    $(LOCAL_PATH) \
+    configs/wlan/wifi_hal
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.st \
@@ -272,7 +277,6 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/pixel/thermal \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/mediatek \
-    hardware/mediatek/wlan/wifi_hal \
     hardware/mediatek/libmtkperf_client
 
 # Task Profiles
@@ -302,7 +306,8 @@ $(call soong_config_set_bool,mediatek_wifi_hal,use_pre_u_qpr2_struct,true)
 
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
-    wpa_supplicant \
+    wpa_supplicant_8_lib \
+    libwifi-hal-wrapper \
     hostapd
 
 PRODUCT_COPY_FILES += \
